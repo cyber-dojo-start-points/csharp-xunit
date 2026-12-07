@@ -1,13 +1,13 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/csharp_xunit:79b7717@sha256:c5bca1aa88538b76056debdae622e6e3e43fff83bd3f0df7453747cc1d629378",
-  "display_name": "C# 15.0, xUnit 4.0.3",
+  "image_name": "ghcr.io/cyber-dojo-languages/csharp_xunit:79b7717@sha256:e89c45016bee414df1cd437f286e46ba60570591c458bb36cac4847c6df9237d",
+  "display_name": "C# 15.0, xUnit 4.0.4",
   "language": [
     "C#",
     "15.0"
   ],
   "test_framework": [
     "xUnit",
-    "4.0.3"
+    "4.0.4"
   ],
   "visible_filenames": [
     "cyber-dojo.sh",
